@@ -1,0 +1,19 @@
+# commerce-order-asset-upload
+
+> Go service that approves order assets and returns presigned browser PUT URLs.
+
+## What this repository proves
+
+User outcome: A single binary that applies order-state policy before issuing direct browser upload URLs.
+Use case: commerce-asset-upload
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: go
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `/v1/storage/object/presign/`
+
+Infrai capabilities used: storage.bucket.create, storage.object.presign
+Runnable entry points: `main.go`
+Verification sources: `order_asset_test.go`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
